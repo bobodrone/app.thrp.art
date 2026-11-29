@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Support\Facades\Storage;
+use League\Flysystem\PathTraversalDetected;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -61,7 +62,16 @@ class ServeUploadedSvg extends Controller
 
         // Containment is checked on the resolved path, so neither `..` segments
         // nor a symlink inside the directory can point outside it.
-        $absolute = realpath($disk->path($path));
+        //
+        // Flysystem rejects `..` segments itself, by throwing rather than by
+        // returning a path. That is the same answer this method already gives for
+        // anything outside the directory, so it is turned back into null instead
+        // of being allowed to surface as a 500.
+        try {
+            $absolute = realpath($disk->path($path));
+        } catch (PathTraversalDetected) {
+            return null;
+        }
 
         if ($absolute === false || ! str_starts_with($absolute, $root.DIRECTORY_SEPARATOR)) {
             return null;
