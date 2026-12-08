@@ -22,7 +22,10 @@
               All artwork and content produced by Responders on this site is released under a Creative Commons license. This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, even for commercial purposes. If others remix, adapt, or build upon the material, they must license the modified material under identical terms. https://creativecommons.org/licenses/by-sa/4.0/
             </p>
             <p class="mb-6 font-body text-sm text-soil-600">
-              The Human Response Project was conceived by Robin Vincent in May 2026 after a conversation about being ridiculously human in the face of AI. He is immensely grateful to everyone who has contributed and continues to support this project, particularly Pennache who has single-handedly realised the idea into a workable web app. 
+              The views of the Responders are their own and may or may not represent or reflect the views of the other responders or the originators of this site. THRP takes no responsibility for the content of a response, but if you consider a response to be offensive or inappropriate in any way, please get in touch and we will review it.
+            </p>
+            <p class="mb-6 font-body text-sm text-soil-600">
+              The Human Response Project was conceived by Robin Vincent in May 2026 after a conversation about being ridiculously human in the face of AI. He is immensely grateful to everyone who has contributed and continues to support this project, particularly Pennache who has single-handedly realised the idea into a workable web app.
             </p>
 
             <h2 class="mb-1 font-display text-2xl font-black text-soil-900">CREDITS</h1>
